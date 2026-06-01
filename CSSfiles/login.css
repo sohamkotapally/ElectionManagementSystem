@@ -40,11 +40,50 @@ img{
     width : 200px;
     height: 70px;
 }
-
-form{
-    border : 1px solid black;
+main{
+    padding: 130px;
     display: flex;
-    flex : 1;
-    align-items: center;
+    flex: 1;
     justify-content: center;
 }
+
+main form{
+    text-align: center;
+    border-radius: 8px;
+    background-color: rgb(243, 229, 195);
+    padding: 100px;
+    label{
+        display: block;
+        font-size: larger;
+        align-items: center;
+    }
+    a{
+        
+        font-size: small;
+    }
+    button{
+        justify-content: center;
+    }
+}
+input{
+    border-style: none;
+    width: 400px;
+    height: 35px;
+    border-radius: 5px;
+}
+input:focus{
+    outline: rgb(230, 175, 107);
+}
+#login{
+    
+    font-size: large;
+    width: 197px;
+    margin-right: 10px;
+    height: 31px;
+}
+#register{
+    font-size: large;
+    height: 31px;
+    width: 197px;
+}
+
