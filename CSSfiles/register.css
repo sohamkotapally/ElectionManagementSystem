@@ -64,18 +64,17 @@ img{
     flex-direction: column; 
 }
 form{
+    h2{text-align: center;}
     background-color:rgb(243, 229, 195); ;
     border-radius: 8px;
     padding: 30px;
-
-    text-align: left;
-    align-items:;
-    display: inline-flex;
-    flex: 1;
-    flex-direction: column; 
-    justify-content: center;
-    width: 500px;
+    width: 400px;
+    button{
+        margin-left: 70px;
+        width: 200px;
+    }
 }
 .label{
     width: 50px;
+    
 }

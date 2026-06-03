@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="/CSSfiles/register.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
     <header>
@@ -24,18 +25,21 @@
         </nav>
 
     <section id="form">
-        <label for="" id>Register</label><br>
         <form action="">
-          <label for="fullnzme"> Name: </label>
-                <input type="text" name="fullname" id="fname"><br>
+            
+        <h2>Registration form</h2><br>
+            <section>
+                Name: <input type="text" name="fullname" id="fname">
+            </section><br>
             <section>Flat/House No : <input type="text" name="houseno" id="houseno"></section><br>
             <section>Email : <input type="text" name="email" id="email"></section><br>
             <section>Mobile Number : <input type="text" name="no" id="no"></section><br>
             <section>Password : <input type="password" name="pwd" id="pwd"></section><br>
             <section>Confirm Password: <input type="text" name="confirmpwd" id="confirmpwd"></section><br>
             <section>Resident Type: Owner <input type="radio" name="Owner" id="owner">Tenant<input type="radio" name="radio" id="radio"></section><br>
-            <Button type="submit" id="register">Register</Button>
+            <Button type="button"class="btn btn-dark">Register</Button>
         </form>
     </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
